@@ -47,3 +47,8 @@ Thumbs.db
 .idea/
 .vscode/
 *.code-workspace
+
+# Local Maya working cases, including geometry and review images
+ViSculpt-*/
+candidate-*/
+/maya/cases/
