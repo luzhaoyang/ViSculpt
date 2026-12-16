@@ -25,6 +25,12 @@ Bo Pang∗, Jiaqi Pan∗, Xiaocheng Zhang, Jiacheng Xu, Guoping Wang†, Peng-Sh
 </div>
 
 
+## Maya / MetaHuman · 固定拓扑试雕
+
+[快速上手与验证](maya/README.md) · [开发方案](maya/DEVELOPMENT.zh-CN.md) · [Maya 入口](maya/launch_vi_sculpt.py)
+
+Maya 2023 / 2026 preview. Drag `maya/launch_vi_sculpt.py` into a Maya viewport from a local checkout. Local sculpting uses the Maya Python runtime. Optional visual planning runs in the repository's separate environment. Maya host and real asset acceptance are pending. The following installation instructions apply to the original Blender workflow.
+
 ## Requirements
 
 - Windows 10/11 or macOS 13 or newer
